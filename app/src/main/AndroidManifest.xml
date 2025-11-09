@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    package="com.example.taximeter">
+
+    <!-- Permissions de localisation (vous les aviez) -->
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+
+    <!--
+        ===================================================================
+        CORRECTION DE L'ERREUR (API 29+)
+        Ajout de la permission spécifique pour le type "location".
+        Ceci corrige l'erreur que vous avez vue.
+        ===================================================================
+    -->
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_LOCATION" />
+
+    <!--
+        Nous gardons l'ancienne permission pour la compatibilité
+        avec les versions d'Android antérieures à l'API 29.
+    -->
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+
+    <!-- Permission de notification (vous l'aviez) -->
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+
+    <!-- Permission Internet (vous l'aviez) -->
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <!-- Permission Caméra (requise pour ZXing / QR Code) -->
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-feature android:name="android.hardware.camera" android:required="false" />
+
+
+    <!--
+        tools:replace="android:label"
+        Corrige les erreurs de fusion de 'label' causées par les bibliothèques.
+    -->
+    <application
+        android:allowBackup="true"
+        android:icon="@drawable/ic_taxi"
+        android:label="@string/app_name"
+        android:roundIcon="@drawable/ic_taxi"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.TaxiMeterApp"
+        tools:replace="android:label">
+
+        <!--
+            Utilisation de la variable de clé API sécurisée
+            (issue de local.properties).
+        -->
+        <meta-data
+            android:name="com.google.android.geo.API_KEY"
+            android:value="${MAPS_API_KEY}" />
+
+        <activity
+            android:name=".LoginActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity android:name=".MainActivity" />
+        <activity android:name=".RegisterActivity" />
+        <activity android:name=".SettingsActivity" />
+        <activity android:name=".ProfileActivity" />
+
+        <service
+            android:name=".service.LocationService"
+            android:foregroundServiceType="location"
+            tools:targetApi="31" />
+        <!--
+            La déclaration 'android:foregroundServiceType="location"'
+            agit comme la "justification" requise par Android 14.
+            Une fois la permission ci-dessus ajoutée,
+            l'avertissement devrait disparaître.
+        -->
+
+    </application>
+
+</manifest>

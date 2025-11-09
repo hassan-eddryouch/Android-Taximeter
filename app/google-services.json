@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "788864880293",
+    "project_id": "taximeter-app-6b0eb",
+    "storage_bucket": "taximeter-app-6b0eb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:788864880293:android:c04e683e4c2a82e308c74c",
+        "android_client_info": {
+          "package_name": "com.example.taximeter"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBZwPuyLQcMACEFZd9KLw1UGweH2Ctx-W8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

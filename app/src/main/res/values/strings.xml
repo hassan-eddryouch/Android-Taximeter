@@ -1,0 +1,55 @@
+<resources>
+    <string name="app_name">Taxi Compteur</string>
+
+    <string name="welcome">Bienvenue, Chauffeur</string>
+    <string name="email">Email</string>
+    <string name="password">Mot de passe</string>
+    <string name="forgot_password">Mot de passe oublié ?</string>
+    <string name="login">Connexion</string>
+    <string name="no_account">Pas de compte ?</string>
+    <string name="create_account">Créer un compte</string>
+    <string name="full_name">Nom complet</string>
+    <string name="phone_number">Numéro de téléphone</string>
+    <string name="license_type">Type de permis</string>
+    <string name="license_b">Type B - Professionnel</string>
+    <string name="license_c">Type C - Transport Public</string>
+
+    <string name="fare">Tarif</string>
+    <string name="distance">Distance</string>
+    <string name="time">Temps</string>
+    <string name="start_trip">Démarrer la course</string>
+    <string name="stop_trip">Arrêter la course</string>
+    <string name="settings">Paramètres</string>
+    <string name="driver_profile">Profil du Chauffeur</string>
+
+    <string name="language">Langue</string>
+    <string name="arabic">العربية (Arabe)</string>
+    <string name="english">English (Anglais)</string>
+    <string name="french">Français</string>
+    <string name="fare_settings">Paramètres du tarif</string>
+    <string name="base_fare">Tarif de base</string>
+    <string name="fare_per_km">Tarif par km</string>
+    <string name="fare_per_minute">Tarif par minute</string>
+    <string name="notifications">Notifications</string>
+    <string name="trip_notifications">Notifications de course</string>
+    <string name="sound_notifications">Notifications sonores</string>
+    <string name="map_settings">Paramètres de la carte</string>
+    <string name="show_traffic">Afficher le trafic</string>
+    <string name="dark_map">Carte en mode sombre</string>
+    <string name="about">À propos</string>
+    <string name="app_version">Version de application</string>
+    <string name="save_settings">Enregistrer</string>
+
+    <string name="driver_info">Informations du Chauffeur</string>
+    <string name="age">Âge</string>
+    <string name="scan_qr_code">Scannez pour voir les détails</string>
+
+    <string name="location_service_channel_name">Suivi de la course</string>
+    <string name="location_service_notification_title">Course en cours…</string>
+    <string name="location_service_notification_text">Tarif actuel : %1$s DH</string>
+    <string name="trip_finished_channel_name">Fin de course</string>
+    <string name="trip_finished_notification_title">Course Terminée</string>
+    <string name="trip_finished_notification_text">Tarif final: %1$s DH | Distance: %2$s km | Temps: %3$s</string>
+
+    <string name="permission_location_rationale">accès à la localisation est nécessaire pour suivre la course.</string>
+</resources>

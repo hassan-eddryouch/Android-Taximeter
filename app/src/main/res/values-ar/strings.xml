@@ -1,0 +1,54 @@
+<resources>
+    <string name="app_name">عداد التاكسي</string>
+    <string name="welcome">مرحبًا بك أيها السائق</string>
+    <string name="email">البريد الإلكتروني</string>
+    <string name="password">كلمة المرور</string>
+    <string name="forgot_password">هل نسيت كلمة المرور؟</string>
+    <string name="login">تسجيل الدخول</string>
+    <string name="no_account">ليس لديك حساب؟</string>
+    <string name="create_account">إنشاء حساب</string>
+    <string name="full_name">الاسم الكامل</string>
+    <string name="phone_number">رقم الهاتف</string>
+    <string name="license_type">نوع الرخصة</string>
+    <string name="license_b">الفئة ب - مهني</string>
+    <string name="license_c">الفئة ج - نقل عمومي</string>
+
+    <string name="fare">الأجرة</string>
+    <string name="distance">المسافة</string>
+    <string name="time">الوقت</string>
+    <string name="start_trip">بدء الرحلة</string>
+    <string name="stop_trip">إيقاف الرحلة</string>
+    <string name="settings">الإعدادات</string>
+    <string name="driver_profile">ملف السائق</string>
+
+    <string name="language">اللغة</string>
+    <string name="arabic">العربية</string>
+    <string name="english">الإنجليزية</string>
+    <string name="french">الفرنسية</string>
+    <string name="fare_settings">إعدادات الأجرة</string>
+    <string name="base_fare">الأجرة الأساسية</string>
+    <string name="fare_per_km">الأجرة لكل كيلومتر</string>
+    <string name="fare_per_minute">الأجرة لكل دقيقة</string>
+    <string name="notifications">الإشعارات</string>
+    <string name="trip_notifications">إشعارات الرحلة</string>
+    <string name="sound_notifications">إشعارات صوتية</string>
+    <string name="map_settings">إعدادات الخريطة</string>
+    <string name="show_traffic">إظهار حركة المرور</string>
+    <string name="dark_map">خريطة داكنة</string>
+    <string name="about">حول التطبيق</string>
+    <string name="app_version">إصدار التطبيق</string>
+    <string name="save_settings">حفظ الإعدادات</string>
+
+    <string name="driver_info">معلومات السائق</string>
+    <string name="age">العمر</string>
+    <string name="scan_qr_code">امسح الرمز لرؤية التفاصيل</string>
+
+    <string name="location_service_channel_name">تتبع الرحلة</string>
+    <string name="location_service_notification_title">الرحلة قيد التنفيذ…</string>
+    <string name="location_service_notification_text">الأجرة الحالية: %1$s درهم</string>
+    <string name="trip_finished_channel_name">نهاية الرحلة</string>
+    <string name="trip_finished_notification_title">تم إنهاء الرحلة</string>
+    <string name="trip_finished_notification_text">الأجرة النهائية: %1$s درهم | المسافة: %2$s كم | الوقت: %3$s</string>
+
+    <string name="permission_location_rationale">الوصول إلى الموقع ضروري لتتبع الرحلة.</string>
+</resources>
